@@ -2,8 +2,8 @@
 
 🎓 I am studying to become a **frontend developer**.    
 
-#### ✨For me, coding is about solving problems for real people and making their everyday lives easier.
 
+#### ✨For me, coding is about solving problems for real people and making their everyday lives easier.✨
 ---
 
 ### 🛠️ Tech Stack & Skills
@@ -33,7 +33,7 @@ During my education, I have learned to build responsive web solutions using:
 ![GitHub](https://shields.io)
 ![Visual Studio](https://shields.io)
 ![VS Code](https://shields.io)
-![Bruno](https://shields.io) **and AI tools within the development workflow such as** ![Claude](https://shields.io) ![Perplexity](https://shields.io)
+![Bruno](https://shields.io) **and AI tools within the development workflow such as** ![Claude](https://shields.io) **&** ![Perplexity](https://shields.io)
 
 #### ✨ Quality & Design
 * ♿ **Accessibility:** WCAG standards
