@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+Utbildar mig till Frontendutvecklare (YH-examen juni 2027)
 <!--
 **fiag84/fiag84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
