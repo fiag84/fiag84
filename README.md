@@ -17,7 +17,6 @@ During my education, I have learned to build responsive web solutions using:
 
 #### 🧰 Tools & Workflow
 ![Git](https://shields.io), ![GitHub](https://shields.io), ![Visual Studio](https://shields.io), ![VS Code](https://shields.io), ![Bruno](https://shields.io) **and AI tools.**  
-Daily workflow also includes Bruno for API testing. 
 
 #### ✨ Quality & Design
 * ♿ **Accessibility:** WCAG standards
