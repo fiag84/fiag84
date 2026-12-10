@@ -44,7 +44,7 @@ Implemented a responsive contact form using React controlled components.
 Contributed to global styling and interactive navbar hover effects.  
 
 ---
-**🤝[E-Commerce Fashion Store](https://github.com/KristofferNR/javascript1-assignment.git)** `JavaScript` `HTML5` `CSS3` `REST API`  
+**🤝[E-Commerce Fashion Store](https://github.com/KristofferNR/javascript1-assignment.git)** (javascript1-assignment) `JavaScript` `HTML5` `CSS3` `REST API`  
 *My specific role and contribution in this project:*  
 
 **• Authentication & User Profile (login):** Built the login and user registration forms, including error handling, session persistence via localStorage, and a "My Pages" view fetching simulated order history from an external API.  
