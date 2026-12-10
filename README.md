@@ -1,6 +1,7 @@
-# Hi there, I'm Sofia 👋
+## Hi there, I'm Sofia 👋
 
-🎓 I am studying to become a **frontend developer**.    
+🎓 Frontend Developer Student | Graduating June 2027  
+I am currently studying frontend development, focusing on building responsive, accessible, and user-friendly web applications. Alongside my frontend focus, I also have hands-on experience working with backend technologies and databases.
 
 
 #### ✨For me, coding is about solving problems for real people and making their everyday lives easier.✨
@@ -10,40 +11,20 @@
 During my education, I have learned to build responsive web solutions using:  
 #### 🎨 Frontend
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,angular)  
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://shields.io)
-![Angular](https://shields.io)  
 
-
-#### ⚙️ Backend & Data   
-![Frontend](https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,postgres,sqlite)  
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![ASP.NET Core](https://shields.io)
-![C#](https://shields.io)
-![PostgreSQL](https://shields.io)
-![SQLite](https://shields.io) **and REST APIs**
+#### ⚙️ Backend & Data  
+![Frontend](https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,postgres,sqlite) **and REST APIs**
 
 #### 🧰 Tools & Workflow
 ![Frontend](https://skillicons.dev/icons?i=git,github,visualstudio,vscode)  
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Visual Studio](https://shields.io)
-![VS Code](https://shields.io)
-![Bruno](https://shields.io) **and AI tools within the development workflow such as** ![Claude](https://shields.io) **&** ![Perplexity](https://shields.io)
+Daily workflow includes Bruno for API testing and AI tools 
 
 #### ✨ Quality & Design
 * ♿ **Accessibility:** WCAG standards
 * 📐 **UX/UI Design:** Wireframes, prototypes, and heuristics
+---
 
-
-
-
-
-
+### 🤝 Collaboration & Projects  
 
 <!--
 **fiag84/fiag84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -58,4 +39,33 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+![React](https://shields.io)
+![Angular](https://shields.io)  
+
+#### ⚙️ Backend & Data  
+![Frontend](https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,postgres,sqlite)  
+![Node.js](https://shields.io)
+![Express.js](https://shields.io)
+![ASP.NET Core](https://shields.io)
+![C#](https://shields.io)
+![PostgreSQL](https://shields.io)
+![SQLite](https://shields.io) **and REST APIs**
+
+
+#### 🧰 Tools & Workflow
+![Frontend](https://skillicons.dev/icons?i=git,github,visualstudio,vscode)  
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Visual Studio](https://shields.io)
+![VS Code](https://shields.io)
+![Bruno](https://shields.io) **and AI tools within the development workflow such as** ![Claude](https://shields.io) **&** ![Perplexity](https://shields.io)
+
+
+### 🤝 Collaboration & Projects  
+Check out my pinned repositories below to see both solo assignments and group projects built in collaboration with classmates—including my specific roles and contributions in each project's README.
 -->
