@@ -25,6 +25,23 @@ Daily workflow includes Bruno for API testing and AI tools
 ---
 
 ### 🤝 Collaboration & Projects  
+Check out my pinned repositories below to see both solo assignments and group projects built in collaboration with classmates—includes a README in each project. 
+
+-**Movie App** built with ***React, Vite, Zustand, React Router, CSS3 and TMDB API***  
+*My specific role and contribution in this project:*  
+**• API Integration (feature/api):**  
+Built reusable and endpoint-specific fetch functions to retrieve data from the TMDB API.  
+
+**• Filtering & Sorting (feature/moviefilter):**  
+Developed the responsive MovieFilter component with logic to sort movies by release date, alphabetical order, and popularity.  
+
+**• Contact Form (feature/contact-form):**  
+Implemented a responsive contact form using React controlled components.  
+
+**• UI & Styling:**  
+Contributed to global styling and interactive navbar hover effects.
+
+
 
 <!--
 **fiag84/fiag84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
